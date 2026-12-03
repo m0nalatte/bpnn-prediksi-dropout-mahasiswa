@@ -1,0 +1,67 @@
+{
+  "seed": 42,
+  "label_map": {
+    "Dropout": 0,
+    "Enrolled": 1,
+    "Graduate": 2
+  },
+  "fitur_biner": [
+    "Gender",
+    "Scholarship holder",
+    "Tuition fees up to date",
+    "Debtor",
+    "Displaced"
+  ],
+  "fitur_diskalakan": [
+    "Admission grade",
+    "Previous qualification (grade)",
+    "Age at enrollment",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (evaluations)"
+  ],
+  "skenario": {
+    "A_saat_masuk": [
+      "Admission grade",
+      "Previous qualification (grade)",
+      "Age at enrollment",
+      "Gender",
+      "Scholarship holder",
+      "Tuition fees up to date",
+      "Debtor",
+      "Displaced"
+    ],
+    "B_masuk_sem1": [
+      "Admission grade",
+      "Previous qualification (grade)",
+      "Age at enrollment",
+      "Gender",
+      "Scholarship holder",
+      "Tuition fees up to date",
+      "Debtor",
+      "Displaced",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (evaluations)"
+    ],
+    "C_masuk_sem1_sem2": [
+      "Admission grade",
+      "Previous qualification (grade)",
+      "Age at enrollment",
+      "Gender",
+      "Scholarship holder",
+      "Tuition fees up to date",
+      "Debtor",
+      "Displaced",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 2nd sem (approved)",
+      "Curricular units 2nd sem (grade)",
+      "Curricular units 2nd sem (evaluations)"
+    ]
+  }
+}
