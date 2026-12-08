@@ -1,0 +1,4 @@
+Skenario,Jumlah fitur,Akurasi uji,F1 macro uji
+A_saat_masuk,7,0.6136,0.4392
+B_masuk_sem1,10,0.713,0.6086
+C_masuk_sem1_sem2,13,0.7503,0.6785

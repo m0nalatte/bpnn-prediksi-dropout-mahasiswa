@@ -1,0 +1,4 @@
+Eksperimen,Hidden layer,Learning rate,Epoch maks,Epoch aktual,Batch size,Akurasi validasi,F1 macro validasi,Waktu (detik)
+Model 1,8,0.01,300,14,32,0.7486,0.6571,2.5
+Model 2,16-8,0.01,300,15,32,0.7444,0.6591,2.1
+Model 3,32-16-8,0.001,300,39,32,0.7415,0.6658,7.9

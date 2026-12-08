@@ -9,8 +9,7 @@
     "Gender",
     "Scholarship holder",
     "Tuition fees up to date",
-    "Debtor",
-    "Displaced"
+    "Debtor"
   ],
   "fitur_diskalakan": [
     "Admission grade",
@@ -31,8 +30,7 @@
       "Gender",
       "Scholarship holder",
       "Tuition fees up to date",
-      "Debtor",
-      "Displaced"
+      "Debtor"
     ],
     "B_masuk_sem1": [
       "Admission grade",
@@ -42,7 +40,6 @@
       "Scholarship holder",
       "Tuition fees up to date",
       "Debtor",
-      "Displaced",
       "Curricular units 1st sem (approved)",
       "Curricular units 1st sem (grade)",
       "Curricular units 1st sem (evaluations)"
@@ -55,7 +52,6 @@
       "Scholarship holder",
       "Tuition fees up to date",
       "Debtor",
-      "Displaced",
       "Curricular units 1st sem (approved)",
       "Curricular units 1st sem (grade)",
       "Curricular units 1st sem (evaluations)",

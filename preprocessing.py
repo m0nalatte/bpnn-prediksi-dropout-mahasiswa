@@ -22,7 +22,7 @@ FITUR_MASUK = [
     "Scholarship holder",
     "Tuition fees up to date",
     "Debtor",
-    "Displaced",
+    
 ]
 FITUR_SEM1 = [
     "Curricular units 1st sem (approved)",

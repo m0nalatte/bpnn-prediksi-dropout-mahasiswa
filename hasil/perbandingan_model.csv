@@ -1,0 +1,4 @@
+Model,Akurasi,Precision (macro),Recall (macro),F1 (macro)
+BPNN (terbaik),0.7503,0.689,0.6723,0.6785
+Regresi Logistik,0.7367,0.6649,0.6484,0.653
+Random Forest,0.7503,0.6857,0.6582,0.6643
