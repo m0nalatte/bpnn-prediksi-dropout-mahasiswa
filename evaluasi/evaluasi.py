@@ -43,3 +43,6 @@ ConfusionMatrixDisplay(confusion_matrix(y_te, pred), display_labels=KELAS).plot(
 plt.title("Confusion Matrix BPNN (data uji)")
 plt.tight_layout()
 plt.savefig("hasil/confusion_matrix_bpnn.png", dpi=150)
+laporan = classification_report(y_te, pred, target_names=KELAS,
+                                zero_division=0, output_dict=True)
+pd.DataFrame(laporan).T.round(4).to_csv("hasil/laporan_per_kelas.csv")
